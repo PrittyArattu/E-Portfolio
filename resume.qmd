@@ -4,7 +4,7 @@ page-layout: full
 
 ## Experience
 
-[Download PDF Resume](Arattu_Pritty_Resume.pdf){.btn .btn-primary target="_blank"}
+[Download PDF Resume](Pritty Arattu_Resume.pdf){.btn .btn-primary target="_blank"}
 
 #### City of Fernie  
 *GIS Technologist I*  
